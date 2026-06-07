@@ -1,16 +1,16 @@
-# Rejouice Webpage Clone
+# Aurevo Studio
 
-This project is a clone of the Rejouice website, aiming to replicate the user interface and functionality for learning and development purposes.
+Página institucional premium para a Aurevo, um estúdio fictício de branding de luxo.
 
-## Overview
+## Visão geral
 
-Rejouice is a creative design agency that manages brands. The purpose of this project is to recreate the look and feel of Rejouice for educational purposes and personal development.
+O projeto reaproveita a base animada do clone original e a transforma em uma experiência editorial para um estúdio de estratégia, identidade visual e direção de marca. A página usa imagens realistas em WebP, copy em português e uma estética clara com materiais brancos, acentos em azul e laranja e movimento em GSAP.
 
-## Live Preview
-The live preview of this webpage is hosted at [https://rejouice-webpage-arj.netlify.app](https://rejouice-webpage-arj.netlify.app)
+## Tecnologias
 
-# Technologies Used
 - HTML
 - CSS
 - JavaScript
-
+- GSAP
+- Lenis
+- Swiper
