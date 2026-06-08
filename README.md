@@ -1,5 +1,8 @@
 # Aurevo Studio
 
+![Hero Screenshot](hero-screenshot.png)
+
+
 Página institucional premium para a Aurevo, um estúdio fictício de branding de luxo.
 
 ## Visão geral
